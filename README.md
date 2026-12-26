@@ -16,7 +16,7 @@ Háttértárak tesztelése, formázása és kezelése macOS-en: valódi kapacit�
 | **Partíciók** | Particionálás (MBR, GPT, Apple), partíció létrehozása és törlése, formázás (ExFAT, FAT32, APFS, Mac OS Extended), átnevezés, csatolás |
 | **Eszközök** | Kiadás, elsősegély, SMART-állapot, lemezkép mentése és kiírása (.img, .iso, .xz, .gz, .bz2, .zip, .zst), biztonságos törlés |
 
-A kapacitásteszt felismeri a hamis (felülcímkézett) kártyákat és pendrive-okat, megbecsüli a valós méretüket, és kérésre a valós méretre particionálja őket.
+A kapacitásteszt felismeri a hamis (felülcímkézett) kártyákat és pendrive-okat, megbecsüli a valós méretüket, és kérésre a valós méretre particionálja őket. (A képeken mintaadatok láthatók.)
 
 | Sebességteszt | Partíciók |
 | --- | --- |
@@ -24,7 +24,7 @@ A kapacitásteszt felismeri a hamis (felülcímkézett) kártyákat és pendrive
 
 ## Telepítés
 
-1. Töltsd le a legújabb `DiskTools-….dmg` fájlt a **Releases** oldalról.
+1. Töltsd le a `.dmg` fájlt a [legújabb kiadásból](../../releases/latest).
 2. Nyisd meg, és húzd a DiskTools ikont az Alkalmazások mappára.
 3. A program nincs az Apple-lel hitelesítve, ezért a macOS az első indítást letiltja. Nyisd meg egyszer, majd a **Rendszerbeállítások › Adatvédelem és biztonság** oldal alján válaszd a **Megnyitás mindenképp** gombot.
 
@@ -69,3 +69,19 @@ A program parancssorból is használható, a kapcsolókat a `--help` sorolja fel
 ### Új fordítás
 
 A szövegek kulcsa maga a magyar mondat, a fordítások a `Resources/<nyelv>.lproj/Localizable.strings` fájlokban vannak. A `scripts/l10n.py` minden fordításkor ellenőrzi, hogy egyik nyelvből sem hiányzik semmi. Új nyelvhez egy új `.lproj` mappa, egy sor a `Language.swift` listájába és egy az `Info.plist` nyelvlistájába kell.
+
+## English
+
+DiskTools tests the real capacity of SD cards, USB sticks and drives (it detects fake, relabelled storage), measures sequential and random 4K speed, and manages partitions, formatting, disk images, first aid, SMART status and secure erase.
+
+1. Download the `.dmg` from the [latest release](../../releases/latest) and drag DiskTools to Applications.
+2. Open it. macOS blocks it the first time because it is not notarized by Apple.
+3. Go to **System Settings › Privacy & Security**, scroll down and choose **Open Anyway**.
+
+Requires macOS 14 or later, Apple silicon or Intel. The app follows the system language; you can pick another one in Settings (⌘,). Operations that erase data are disabled on internal disks and always ask for confirmation – still, back up anything important first.
+
+---
+
+Licenc: [MIT](LICENSE), az 1.1-es kiadásra is érvényes. · License: [MIT](LICENSE), also covers release 1.1.
+
+Független projekt, nem az Apple terméke. A macOS és a Mac az Apple Inc. védjegyei. · Independent project, not affiliated with Apple Inc.
