@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "DiskTools";
+"NSHumanReadableCopyright" = "Datenträger testen, formatieren und verwalten.";
+"NSRemovableVolumesUsageDescription" = "DiskTools schreibt beim Testen externer Datenträger, USB-Sticks und Speicherkarten temporäre Testdateien auf das Volume und löscht sie danach.";

@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "DiskTools";
+"NSHumanReadableCopyright" = "Háttértárak tesztelése, formázása és kezelése.";
+"NSRemovableVolumesUsageDescription" = "A DiskTools a külső lemezek, pendrive-ok és memóriakártyák tesztelésekor ideiglenes tesztfájlokat ír a kötetre, majd törli őket.";

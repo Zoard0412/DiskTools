@@ -1,0 +1,22 @@
+DiskTools – első indítás
+
+1. Húzd a DiskTools ikont az Applications (Alkalmazások) mappára.
+2. Nyisd meg az Alkalmazások mappából. A program nincs az Apple-lel hitelesítve,
+   ezért a macOS az első indítást letiltja.
+3. Rendszerbeállítások › Adatvédelem és biztonság › görgess le ›
+   „Megnyitás mindenképp”, majd nyisd meg újra a programot.
+
+A nyers lemezműveletekhez (kapacitásteszt, törlés, lemezkép) a macOS
+rendszergazdai jóváhagyást kér – ezt a rendszer saját ablaka kezeli.
+
+
+DiskTools – first launch
+
+1. Drag the DiskTools icon onto the Applications folder.
+2. Open it from Applications. The app is not notarized by Apple, so macOS
+   blocks the first launch.
+3. System Settings › Privacy & Security › scroll down › “Open Anyway”,
+   then open the app again.
+
+Raw disk operations (capacity test, erase, disk images) ask for administrator
+approval – this is handled by the system's own dialog.

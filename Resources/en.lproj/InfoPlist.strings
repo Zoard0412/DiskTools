@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "DiskTools";
+"NSHumanReadableCopyright" = "Test, format and manage storage devices.";
+"NSRemovableVolumesUsageDescription" = "DiskTools writes temporary test files to external disks, USB sticks and memory cards while testing them, then deletes them.";

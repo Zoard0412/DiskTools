@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "DiskTools";
+"NSHumanReadableCopyright" = "Probar, formatear y gestionar unidades de almacenamiento.";
+"NSRemovableVolumesUsageDescription" = "DiskTools escribe archivos de prueba temporales en discos externos, memorias USB y tarjetas de memoria mientras los prueba y después los borra.";
